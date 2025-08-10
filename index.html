@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Login</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+   <section id="reg">
+      <div class="reg">
+         <div class="reg-ic">
+            <span class="icon">&#x2190;</span>
+            <h4><a href="#">Back to Home</a></h4>
+         </div>
+         <div class="reguser-container">
+            <div class="reguser" id="reguser">
+               <div class="user">
+                  <div class="icon">
+                     <span class="log-img">
+                        <img src="icon-onboarding.svg" alt="R">
+                     </span>
+                     <h2>Create Account</h2>
+                     <p>Join event planners worldwide using Eventify</p>
+                  </div>
+               </div>
+
+               <div class="form">
+                  <form id="regForm" action="#">
+                     <div class="inp">
+                        <label for="regName">Full name</label>
+                        <div class="input-container">
+                           <span class="icon">&#128100;</span>
+                           <input type="text" name="name" id="regName" placeholder="Enter your full name" required>
+                        </div>
+                     </div>
+                     <div class="inp">
+                        <label for="regEmail">Email</label>
+                        <div class="input-container">
+                           <span class="icon">&#9993;&#65039;</span>
+                           <input type="email" name="email" id="regEmail" placeholder="Enter your email" required>
+                        </div>
+                     </div>
+                     <div class="inp">
+                        <label for="regPassword">Password</label>
+                        <div class="input-container">
+                           <span class="icon">&#128271;</span>
+                           <input type="password" name="password" id="regPassword" required>
+                        </div>
+                     </div>
+                     <div class="inp">
+                        <label for="regConfirm">Confirm Password</label>
+                        <div class="input-container">
+                           <sapn class="icon">&#128271;</sapn>
+                           <input type="password" name="confirmPassword" id="regConfirm">
+                        </div>
+                     </div>
+                     <div class="create-acc">
+                        <button id="btnRegister">Create Account</button>
+                        <div class="p-btn">
+                           <p>Already have an account?
+                              <button id="showLoginBtn">Sign in</button>
+                           </p>
+                        </div>
+                     </div>
+                  </form>
+               </div>
+            </div>
+         </div>
+      </div>
+   </section>
+
+
+   <section id="login" style="display: none;">
+      <div class="reg">
+         <div class="reg-ic">
+            <span class="icon">&#x2190;</span>
+            <h4><a href="#">Back to Home</a></h4>
+         </div>
+      </div>
+      <div class="login-container">
+         <div class="login-box">
+            <div class="login">
+               <div class="log">
+                  <span class="log-img">
+                     <img src="icon-collaboration.svg" alt="L">
+                  </span>
+                  <h2>Welcome Back</h2>
+                  <p>Sign in to access your event management platform</p>
+               </div>
+               <div class="form">
+                  <form id="loginForm" action="#">
+                     <div class="inp">
+                        <label for="loginEmail">Email</label>
+                        <div class="input-container">
+                           <span class="icon">&#9993;&#65039;</span>
+                           <input type="email" name="email" id="loginEmail" placeholder="Enter your email" required>
+                        </div>
+                     </div>
+
+                     <div class="inp">
+                        <label for="loginPassword">Password</label>
+                        <div class="input-container">
+                           <span class="icon">&#128271;</span>
+                           <input type="password" name="password" id="loginPassword" placeholder="Enter your password"
+                              required>
+                        </div>
+                     </div>
+
+                     <p id="loginError" style="color:#e45675;"></p>
+
+                     <div class="create-acc">
+                        <button id="btnLogin">Sign In</button>
+                        <div class="p-btn">
+                           <p>Don't have an account?
+                              <button id="showRegBtn">Sign Up</button>
+                           </p>
+                        </div>
+                  </form>
+               </div>
+            </div>
+         </div>
+      </div>
+   </section>
+
+
+   <script src="reglog.js"></script>
+</body>
+
+</html>
